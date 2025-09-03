@@ -7,3 +7,4 @@ Always refer to this page for any updates and to easily access and navigate betw
 Thank you!
 
 Projects repositories:
+> CLI-Calculator - https://github.com/estevao-s-dev/CLI-Calculator
